@@ -1,0 +1,25 @@
+{
+    "best_model_name": "Random Forest",
+    "best_accuracy": 0.9982081772275615,
+    "n_features": 8,
+    "feature_names": [
+        "Alkphos Alkaline Phosphotase",
+        "Sgot Aspartate Aminotransferase",
+        "Sgpt Alamine Aminotransferase",
+        "Total Bilirubin",
+        "A/G Ratio Albumin and Globulin Ratio",
+        "Direct Bilirubin",
+        "ALB Albumin",
+        "Total Protiens"
+    ],
+    "all_models_accuracy": {
+        "Random Forest": 0.9982081772275615,
+        "XGBoost": 0.9887603844274312,
+        "Logistic Regression": 0.723570614106532,
+        "AdaBoost": 0.6593907802573709,
+        "SVM": 0.8235869034044633,
+        "KNN": 0.9931584948688712,
+        "CatBoost": 0.9977194982896237,
+        "ANN": 0.9578107183580388
+    }
+}
